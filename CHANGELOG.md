@@ -13,3 +13,10 @@ All notable changes to this Voratiq-maintained fork are documented here.
 
 - Avoid non-blocking stdout panics by piping child output when stdout is not a TTY.
 - Add host/port context to proxy socket error logs for easier debugging.
+
+## 0.0.29-voratiq3 - 2026-12-01
+
+- Migrate `zod` from `^3.24.1` to `^4.6.6` (`GHSA-mrhx-c7xc-m3w5`).
+- Bump `shell-quote` floor from `^1.8.3` to `^1.8.5` (`GHSA-w7jw-789q-3m8p`, `GHSA-395f-4hp3-45gv`).
+- Move `@types/lodash-es` from `dependencies` to `devDependencies`.
+- Clear remaining dev-dependency audit advisories.
